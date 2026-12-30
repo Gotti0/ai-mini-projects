@@ -1,0 +1,47 @@
+{
+  "name": "R1",
+  "config": {
+    "method": "lora",
+    "seed": 42,
+    "lr": 0.0002,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "adapter": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ],
+      "bias": "none"
+    }
+  },
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You route customer inquiries at a bank to one department.\n\nLabels:\n- security: lost or stolen card or phone, exposed card or PIN details, fraud, or a payment, direct debit or cash withdrawal the customer did not make\n- card: ordering, delivery, activation or use of a card, changing or unblocking a PIN, how to freeze a card, a card kept by an ATM\n- transaction: payments, extra fees, duplicate charges, refunds, transfers, balance, top-ups, wrong cash amounts, currency exchange\n- account: opening, managing or closing an account, identity verification, app login or passcode, source of funds\n\nIf the inquiry describes an actual security incident, choose security even when another label also fits.\n\nReply with JSON only, using the single key \"label\". Example: {\"label\": \"card\"}"
+    },
+    {
+      "role": "user",
+      "content": "<inquiry>"
+    }
+  ],
+  "prompt_id": "6cb908bfaa408df4be82347abe03e97374cb3ced25490356f8a65fb82c2964cb",
+  "train_digest": "962c555836df8ae3050db3e6f01806f0e42b7220e1be5abcc68144621f49e302",
+  "n": 3000,
+  "distribution": {
+    "security": 450,
+    "transaction": 1682,
+    "card": 579,
+    "account": 289
+  }
+}
