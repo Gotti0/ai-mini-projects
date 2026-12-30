@@ -1,0 +1,2 @@
+# 공통 코드가 data/의 SHA-256을 검사하고 setup.sh는 Linux에서 실행되므로, Windows의 CRLF 변환을 막는다.
+* text=auto eol=lf
