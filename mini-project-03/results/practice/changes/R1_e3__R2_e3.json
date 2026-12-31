@@ -1,0 +1,77 @@
+{
+  "before": "R1_e3",
+  "after": "R2_e3",
+  "counts": {
+    "fixed": 3,
+    "regressed": 8,
+    "still_wrong": 31,
+    "recovered": 1,
+    "new_miss": 0,
+    "fp_removed": 1,
+    "fp_added": 5
+  },
+  "ids": {
+    "fixed": [
+      "train-00246",
+      "train-04099",
+      "train-04665"
+    ],
+    "regressed": [
+      "train-00033",
+      "train-00827",
+      "train-01482",
+      "train-01715",
+      "train-02844",
+      "train-03090",
+      "train-06306",
+      "train-08196"
+    ],
+    "still_wrong": [
+      "train-00582",
+      "train-00599",
+      "train-01009",
+      "train-01272",
+      "train-01296",
+      "train-01323",
+      "train-01354",
+      "train-02688",
+      "train-02797",
+      "train-03107",
+      "train-03468",
+      "train-03607",
+      "train-04557",
+      "train-04640",
+      "train-04994",
+      "train-05290",
+      "train-06356",
+      "train-06511",
+      "train-06516",
+      "train-06517",
+      "train-06828",
+      "train-07890",
+      "train-08055",
+      "train-08208",
+      "train-08566",
+      "train-08845",
+      "train-09882",
+      "train-09920",
+      "train-09964",
+      "train-09966",
+      "train-09978"
+    ],
+    "recovered": [
+      "train-04665"
+    ],
+    "new_miss": [],
+    "fp_removed": [
+      "train-00246"
+    ],
+    "fp_added": [
+      "train-00033",
+      "train-00827",
+      "train-01296",
+      "train-01482",
+      "train-02844"
+    ]
+  }
+}

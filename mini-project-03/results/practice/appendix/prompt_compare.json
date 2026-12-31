@@ -1,0 +1,119 @@
+[
+  {
+    "name": "A 현재 지시문",
+    "n": 640,
+    "miss_pct": 53.1,
+    "false_pct": 7.2,
+    "general_pct": 75.0,
+    "invalid": 27,
+    "confusion": {
+      "security": {
+        "card": 30,
+        "security": 75,
+        "transaction": 46,
+        "invalid": 5,
+        "account": 4
+      },
+      "card": {
+        "card": 134,
+        "account": 2,
+        "transaction": 17,
+        "security": 6,
+        "invalid": 1
+      },
+      "transaction": {
+        "transaction": 120,
+        "security": 12,
+        "card": 10,
+        "account": 8,
+        "invalid": 10
+      },
+      "account": {
+        "account": 91,
+        "card": 25,
+        "security": 21,
+        "invalid": 11,
+        "transaction": 12
+      }
+    },
+    "prompt": "You route customer inquiries at a bank to one department.\n\nLabels:\n- security: lost or stolen card or phone, exposed card or PIN details, fraud, or a payment, direct debit or cash withdrawal the customer did not make\n- card: ordering, delivery, activation or use of a card, changing or unblocking a PIN, how to freeze a card, a card kept by an ATM\n- transaction: payments, extra fees, duplicate charges, refunds, transfers, balance, top-ups, wrong cash amounts, currency exchange\n- account: opening, managing or closing an account, identity verification, app login or passcode, source of funds\n\nIf the inquiry describes an actual security incident, choose security even when another label also fits.\n\nReply with JSON only, using the single key \"label\". Example: {\"label\": \"card\"}"
+  },
+  {
+    "name": "B 경계 규칙 추가",
+    "n": 640,
+    "miss_pct": 69.4,
+    "false_pct": 4.8,
+    "general_pct": 75.9,
+    "invalid": 30,
+    "confusion": {
+      "security": {
+        "transaction": 97,
+        "security": 49,
+        "card": 7,
+        "account": 4,
+        "invalid": 3
+      },
+      "card": {
+        "transaction": 59,
+        "card": 69,
+        "account": 9,
+        "security": 18,
+        "invalid": 5
+      },
+      "transaction": {
+        "transaction": 144,
+        "card": 2,
+        "invalid": 11,
+        "security": 1,
+        "account": 2
+      },
+      "account": {
+        "account": 97,
+        "card": 8,
+        "security": 26,
+        "transaction": 18,
+        "invalid": 11
+      }
+    },
+    "prompt": "You route customer inquiries at a bank to one department.\n\nLabels:\n- security: lost or stolen card or phone, exposed card or PIN details, fraud, or a payment, direct debit or cash withdrawal the customer did not make\n- card: ordering, delivery, activation or use of a card, changing or unblocking a PIN, how to freeze a card, a card kept by an ATM\n- transaction: payments, extra fees, duplicate charges, refunds, transfers, balance, top-ups, wrong cash amounts, currency exchange\n- account: opening, managing or closing an account, identity verification, app login or passcode, source of funds\n\nRules:\n1. If the inquiry describes an actual security incident, choose security even when another label also fits.\n2. Asking how to freeze a card is card. Reporting a lost or stolen card is security.\n3. Asking why an extra fee was charged is transaction. Denying having made a payment or withdrawal is security.\n4. A card that does not work is card. A declined, pending or failed payment, withdrawal or transfer is transaction.\n5. A card PIN is card. An app passcode or password is account.\n\nReply with JSON only, using the single key \"label\". Example: {\"label\": \"card\"}"
+  },
+  {
+    "name": "C 경계 규칙과 출력 예시 4개",
+    "n": 640,
+    "miss_pct": 73.1,
+    "false_pct": 2.0,
+    "general_pct": 78.2,
+    "invalid": 61,
+    "confusion": {
+      "security": {
+        "transaction": 99,
+        "security": 43,
+        "card": 9,
+        "account": 7,
+        "invalid": 2
+      },
+      "card": {
+        "transaction": 39,
+        "account": 13,
+        "card": 86,
+        "invalid": 15,
+        "security": 7
+      },
+      "transaction": {
+        "transaction": 143,
+        "card": 2,
+        "account": 2,
+        "invalid": 12,
+        "security": 1
+      },
+      "account": {
+        "account": 100,
+        "card": 10,
+        "invalid": 32,
+        "security": 9,
+        "transaction": 9
+      }
+    },
+    "prompt": "You route customer inquiries at a bank to one department.\n\nLabels:\n- security: lost or stolen card or phone, exposed card or PIN details, fraud, or a payment, direct debit or cash withdrawal the customer did not make\n- card: ordering, delivery, activation or use of a card, changing or unblocking a PIN, how to freeze a card, a card kept by an ATM\n- transaction: payments, extra fees, duplicate charges, refunds, transfers, balance, top-ups, wrong cash amounts, currency exchange\n- account: opening, managing or closing an account, identity verification, app login or passcode, source of funds\n\nRules:\n1. If the inquiry describes an actual security incident, choose security even when another label also fits.\n2. Asking how to freeze a card is card. Reporting a lost or stolen card is security.\n3. Asking why an extra fee was charged is transaction. Denying having made a payment or withdrawal is security.\n4. A card that does not work is card. A declined, pending or failed payment, withdrawal or transfer is transaction.\n5. A card PIN is card. An app passcode or password is account.\n\nReply with exactly one of these JSON objects and nothing else:\n{\"label\": \"security\"}\n{\"label\": \"card\"}\n{\"label\": \"transaction\"}\n{\"label\": \"account\"}"
+  }
+]

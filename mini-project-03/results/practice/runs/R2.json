@@ -1,0 +1,200 @@
+[
+  {
+    "name": "R2_e1",
+    "n": 1987,
+    "correct": 1908,
+    "accuracy_pct": 96.02415702063412,
+    "invalid": 0,
+    "format_ok_pct": 100.0,
+    "security_n": 144,
+    "missed": 16,
+    "miss_pct": 11.11111111111111,
+    "general_n": 1843,
+    "false_security": 11,
+    "false_pct": 0.5968529571351058,
+    "general_correct": 1780,
+    "general_pct": 96.58166033640804,
+    "confusion": {
+      "security": {
+        "security": 128,
+        "card": 2,
+        "transaction": 14,
+        "account": 0,
+        "invalid": 0
+      },
+      "card": {
+        "security": 6,
+        "card": 384,
+        "transaction": 26,
+        "account": 9,
+        "invalid": 0
+      },
+      "transaction": {
+        "security": 4,
+        "card": 2,
+        "transaction": 1203,
+        "account": 5,
+        "invalid": 0
+      },
+      "account": {
+        "security": 1,
+        "card": 4,
+        "transaction": 6,
+        "account": 193,
+        "invalid": 0
+      }
+    },
+    "val_loss": 0.01869111,
+    "val_target_tokens": 13909,
+    "loss_seconds": 7.241,
+    "loss_batch": 8,
+    "loss_peak_gib": 4.1908,
+    "loss_reserved_gib": 4.3789,
+    "generation_seconds": 12.761,
+    "generation_batch": 32,
+    "generate_peak_gib": 1.5556,
+    "generate_reserved_gib": 1.8633,
+    "method": "lora",
+    "epoch": 1,
+    "seed": 42,
+    "micro_batch": 8,
+    "accumulation": 2,
+    "gc": false,
+    "train_loss": 0.04272534,
+    "train_peak_gib": 8.3157,
+    "train_seconds": 32.225,
+    "run_peak_bytes": 8929966592
+  },
+  {
+    "name": "R2_e2",
+    "n": 1987,
+    "correct": 1948,
+    "accuracy_pct": 98.0372420734776,
+    "invalid": 0,
+    "format_ok_pct": 100.0,
+    "security_n": 144,
+    "missed": 4,
+    "miss_pct": 2.7777777777777777,
+    "general_n": 1843,
+    "false_security": 8,
+    "false_pct": 0.43407487791644056,
+    "general_correct": 1808,
+    "general_pct": 98.10092240911557,
+    "confusion": {
+      "security": {
+        "security": 140,
+        "card": 0,
+        "transaction": 4,
+        "account": 0,
+        "invalid": 0
+      },
+      "card": {
+        "security": 3,
+        "card": 412,
+        "transaction": 8,
+        "account": 2,
+        "invalid": 0
+      },
+      "transaction": {
+        "security": 4,
+        "card": 4,
+        "transaction": 1202,
+        "account": 4,
+        "invalid": 0
+      },
+      "account": {
+        "security": 1,
+        "card": 5,
+        "transaction": 4,
+        "account": 194,
+        "invalid": 0
+      }
+    },
+    "val_loss": 0.00930253,
+    "val_target_tokens": 13909,
+    "loss_seconds": 7.309,
+    "loss_batch": 8,
+    "loss_peak_gib": 4.1908,
+    "loss_reserved_gib": 4.3789,
+    "generation_seconds": 12.246,
+    "generation_batch": 32,
+    "generate_peak_gib": 1.5556,
+    "generate_reserved_gib": 1.8633,
+    "method": "lora",
+    "epoch": 2,
+    "seed": 42,
+    "micro_batch": 8,
+    "accumulation": 2,
+    "gc": false,
+    "train_loss": 0.00732542,
+    "train_peak_gib": 8.3167,
+    "train_seconds": 32.601,
+    "run_peak_bytes": 8929966592
+  },
+  {
+    "name": "R2_e3",
+    "n": 1987,
+    "correct": 1948,
+    "accuracy_pct": 98.0372420734776,
+    "invalid": 1,
+    "format_ok_pct": 99.9496728736789,
+    "security_n": 144,
+    "missed": 4,
+    "miss_pct": 2.7777777777777777,
+    "general_n": 1843,
+    "false_security": 9,
+    "false_pct": 0.48833423765599565,
+    "general_correct": 1808,
+    "general_pct": 98.10092240911557,
+    "confusion": {
+      "security": {
+        "security": 140,
+        "card": 0,
+        "transaction": 4,
+        "account": 0,
+        "invalid": 0
+      },
+      "card": {
+        "security": 3,
+        "card": 409,
+        "transaction": 8,
+        "account": 5,
+        "invalid": 0
+      },
+      "transaction": {
+        "security": 5,
+        "card": 2,
+        "transaction": 1202,
+        "account": 4,
+        "invalid": 1
+      },
+      "account": {
+        "security": 1,
+        "card": 5,
+        "transaction": 1,
+        "account": 197,
+        "invalid": 0
+      }
+    },
+    "val_loss": 0.01077675,
+    "val_target_tokens": 13909,
+    "loss_seconds": 7.243,
+    "loss_batch": 8,
+    "loss_peak_gib": 4.1908,
+    "loss_reserved_gib": 4.3789,
+    "generation_seconds": 12.551,
+    "generation_batch": 32,
+    "generate_peak_gib": 1.5556,
+    "generate_reserved_gib": 1.8633,
+    "method": "lora",
+    "epoch": 3,
+    "seed": 42,
+    "micro_batch": 8,
+    "accumulation": 2,
+    "gc": false,
+    "train_loss": 0.00131483,
+    "train_peak_gib": 8.3086,
+    "train_seconds": 32.674,
+    "run_peak_bytes": 8929966592
+  }
+]
