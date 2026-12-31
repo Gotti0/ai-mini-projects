@@ -1,0 +1,65 @@
+[
+  {
+    "method": "lora",
+    "batch": 16,
+    "accum": 1,
+    "gc": false,
+    "peak_gib": 15.51,
+    "within_13gib": false,
+    "allocated_before_gib": 0.02
+  },
+  {
+    "method": "lora",
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "peak_gib": 8.3,
+    "within_13gib": true,
+    "allocated_before_gib": 0.02
+  },
+  {
+    "method": "lora",
+    "batch": 16,
+    "accum": 1,
+    "gc": true,
+    "peak_gib": 8.48,
+    "within_13gib": true,
+    "allocated_before_gib": 0.02
+  },
+  {
+    "method": "full",
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "peak_gib": 14.81,
+    "within_13gib": false,
+    "allocated_before_gib": 0.02
+  },
+  {
+    "method": "full",
+    "batch": 4,
+    "accum": 4,
+    "gc": false,
+    "peak_gib": 11.62,
+    "within_13gib": true,
+    "allocated_before_gib": 0.02
+  },
+  {
+    "method": "full",
+    "batch": 16,
+    "accum": 1,
+    "gc": true,
+    "peak_gib": 13.43,
+    "within_13gib": false,
+    "allocated_before_gib": 0.02
+  },
+  {
+    "method": "qlora",
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "peak_gib": 9.72,
+    "within_13gib": true,
+    "allocated_before_gib": 0.02
+  }
+]
